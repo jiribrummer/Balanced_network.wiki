@@ -11,3 +11,9 @@
 * Working IF neuron model with one connection between excitatory neurens en one between inhibitory
 * Visualization of V-t of the single neurons and a raster plot of all excitatory and inhibitory neurons
 * To do: larger amount of connections (values of Brunel) between relative small amount of neurons in order to test balance.
+
+### 7-4-2015
+* First version of balanced network
+* Tested with small and medium sized networks (Ne = 400 & Ni= 100). 
+* Results compared with 4 states of brunel (2000). Not very convinicing yet.
+* Bigger networks could not execute on current hardware
