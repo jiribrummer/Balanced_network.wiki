@@ -17,3 +17,9 @@
 * Tested with small and medium sized networks (Ne = 400 & Ni= 100). 
 * Results compared with 4 states of brunel (2000). Not very convinicing yet.
 * Bigger networks could not execute on current hardware
+
+### 8-4-2015
+* Created rasterplot function to see connections between all neurons.
+* Calculated new sparseness in order to test balance with medium sized networks (from Golomb & hansel, 2000)
+* Made balanced network work. Able to reproduce behaviour similar to Brunel (2000), all four states
+* Created some plot function to monitor behaviour and one plot which is similar to the one in Brunel 2000.
