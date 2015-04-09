@@ -23,3 +23,10 @@
 * Calculated new sparseness in order to test balance with medium sized networks (from Golomb & hansel, 2000)
 * Made balanced network work. Able to reproduce behaviour similar to Brunel (2000), all four states
 * Created some plot function to monitor behaviour and one plot which is similar to the one in Brunel 2000.
+
+### 9-4-2015
+* Read literature in order to determine what could be examined next, with the working balanced network
+* Found 3 main directions:
+1. Spatial aspect of the neurons and their connections. There are several ways of networks: locally connected, mostly local and partially long distance and random.
+2. Digging into the network dynamics which are calculated in Brunel. Via simulation the bifurcation points can be determined as well.
+3. Usage of Balanced network for (supervised) learning and the influence of the network variables.
