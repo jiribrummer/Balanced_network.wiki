@@ -1,22 +1,17 @@
 # Balanced Networks
 ## Jiri Brummer
 
-### 1-4-2015
-* Read Brunel (2000) and extracted the parameter values for the balanced network model;
-* Took some tutorials of Brian;
-* Played with example code of an inhibitory recurrent network (from Brain documentation);
-* Set up code with initial values and working to get the group of LIF neurons working.
+### 10-4-2015
+* Focussed on unsupervised learning of balanced networks.
+* Searched for literature and found serveral papers: Yger (2013), Le Mouel (2014) & Krieg (2014).
+* Read Yger (2013) thorough.
 
-### 2-4-2015
-* Working IF neuron model with one connection between excitatory neurens en one between inhibitory
-* Visualization of V-t of the single neurons and a raster plot of all excitatory and inhibitory neurons
-* To do: larger amount of connections (values of Brunel) between relative small amount of neurons in order to test balance.
-
-### 7-4-2015
-* First version of balanced network
-* Tested with small and medium sized networks (Ne = 400 & Ni= 100). 
-* Results compared with 4 states of brunel (2000). Not very convinicing yet.
-* Bigger networks could not execute on current hardware
+### 9-4-2015
+* Read literature in order to determine what could be examined next, with the working balanced network
+* Found 3 main directions:
+1. Spatial aspect of the neurons and their connections. There are several ways of networks: locally connected, mostly local and partially long distance and random.
+2. Digging into the network dynamics which are calculated in Brunel. Via simulation the bifurcation points can be determined as well.
+3. Usage of Balanced network for (unsupervised) learning and the influence of the network variables.
 
 ### 8-4-2015
 * Created rasterplot function to see connections between all neurons.
@@ -24,9 +19,19 @@
 * Made balanced network work. Able to reproduce behaviour similar to Brunel (2000), all four states
 * Created some plot function to monitor behaviour and one plot which is similar to the one in Brunel 2000.
 
-### 9-4-2015
-* Read literature in order to determine what could be examined next, with the working balanced network
-* Found 3 main directions:
-1. Spatial aspect of the neurons and their connections. There are several ways of networks: locally connected, mostly local and partially long distance and random.
-2. Digging into the network dynamics which are calculated in Brunel. Via simulation the bifurcation points can be determined as well.
-3. Usage of Balanced network for (supervised) learning and the influence of the network variables.
+### 7-4-2015
+* First version of balanced network
+* Tested with small and medium sized networks (Ne = 400 & Ni= 100). 
+* Results compared with 4 states of brunel (2000). Not very convinicing yet.
+* Bigger networks could not execute on current hardware
+
+### 2-4-2015
+* Working IF neuron model with one connection between excitatory neurens en one between inhibitory
+* Visualization of V-t of the single neurons and a raster plot of all excitatory and inhibitory neurons
+* To do: larger amount of connections (values of Brunel) between relative small amount of neurons in order to test balance.
+
+### 1-4-2015
+* Read Brunel (2000) and extracted the parameter values for the balanced network model;
+* Took some tutorials of Brian;
+* Played with example code of an inhibitory recurrent network (from Brain documentation);
+* Set up code with initial values and working to get the group of LIF neurons working.
