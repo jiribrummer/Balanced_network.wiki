@@ -1,6 +1,12 @@
 # Balanced Networks
 ## Jiri Brummer
 
+### 13-4-2015
+* Chose to focus on unsupervised learning and how different parameters of the network influence the performance of the network. Studied Yves (2013) in order to understand their methods.
+* To be determined: how is performance defined and what range of the parameters will be examined? (it could be examined how the performance changes whithin a state (f.e. the Asynchronus irragular state) or between states). 
+* Research question yet to be formulated
+* Supplemental methods need to be looked at in order to exclude that this has already been examined in Yger (2013)
+
 ### 10-4-2015
 * Focussed on unsupervised learning of balanced networks.
 * Searched for literature and found serveral papers: Yger (2013), Le Mouel (2014) & Krieg (2014).
