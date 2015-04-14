@@ -1,6 +1,12 @@
 # Balanced Networks
 ## Jiri Brummer
 
+## 14-4-2015
+* Working on LIF neurons with parameters of Yger 2013. Not working yet. Trying to get the equations right.
+* Didn't find any analyses in Yger 2013 similar to my previous proposal, so could continue down this road.
+* Still have to formulate a clear research quation, but chose to experiment with the netwerk first to get a feeling of the possibilities. 
+* Conclusion of day 1 with this set of parameters and assumptions: the methods section is quite difficult to read so I don't expect to have the network running and learning in a couple of days. So first target is going to be working LIF neurons with the parameters of the paper and reprodue figure 2 of yger (2013). 
+
 ### 13-4-2015
 * Chose to focus on unsupervised learning and how different parameters of the network influence the performance of the network. Studied Yves (2013) in order to understand their methods.
 * To be determined: how is performance defined and what range of the parameters will be examined? (it could be examined how the performance changes whithin a state (f.e. the Asynchronus irragular state) or between states). 
