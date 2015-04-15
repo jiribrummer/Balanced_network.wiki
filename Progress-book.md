@@ -1,7 +1,11 @@
 # Balanced Networks
 ## Jiri Brummer
 
-## 14-4-2015
+### 15-4-2015
+* Worked on the artificial input neurons and partly reproduced FIG 2A of Yger 2013. To do: now input is lineair, and it has to be circular.
+* Played with example code of STDP in order to understand it better. Still hard to fully understand how to translate the parameters, functions and constraints from the paper into python code.
+
+### 14-4-2015
 * Working on LIF neurons with parameters of Yger 2013. Not working yet. Trying to get the equations right.
 * Didn't find any analyses in Yger 2013 similar to my previous proposal, so could continue down this road.
 * Still have to formulate a clear research quation, but chose to experiment with the netwerk first to get a feeling of the possibilities. 
