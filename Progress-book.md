@@ -1,6 +1,12 @@
 # Balanced Networks
 ## Jiri Brummer
 
+### 16-4-2015
+* Worked on replica of Yger 2013 Fig 2A. Now working:
+![](https://github.com/jiribrummer/Balanced_network/blob/master/img/Yger%202013%20Fig%20@a%20replica.PNG?raw=true)
+* So now working artificial input for unsupervised learning.
+* TODO: neuron equations, synapses and implementing the learning rule.
+
 ### 15-4-2015
 * Worked on the artificial input neurons and partly reproduced FIG 2A of Yger 2013. To do: now input is lineair, and it has to be circular.
 * Played with example code of STDP in order to understand it better. Still hard to fully understand how to translate the parameters, functions and constraints from the paper into python code.
