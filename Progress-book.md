@@ -4,7 +4,8 @@
 ### 17-4-2015
 * Inhibitory input implemented
 * Initial wieghts of synapses implemented
-* Working on synapses
+* Working equations of neurongroep
+* Synapses initialized. TODO: coulping of differential equations and check whether network behaves like prior belanced netwerk.
 
 ### 16-4-2015
 * Worked on replica of Yger 2013 Fig 2A. Now working:
