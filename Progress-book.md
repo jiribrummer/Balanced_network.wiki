@@ -1,6 +1,11 @@
 # Balanced Networks
 ## Jiri Brummer
 
+### 17-4-2015
+* Inhibitory input implemented
+* Initial wieghts of synapses implemented
+* Working on synapses
+
 ### 16-4-2015
 * Worked on replica of Yger 2013 Fig 2A. Now working:
 ![](https://github.com/jiribrummer/Balanced_network/blob/master/img/Yger%202013%20Fig%20@a%20replica.PNG?raw=true)
