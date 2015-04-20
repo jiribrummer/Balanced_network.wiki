@@ -1,6 +1,9 @@
 # Balanced Networks
 ## Jiri Brummer
 
+### 20-4-2015
+* Preparation for presentation Lab Meeting
+
 ### 17-4-2015
 * Inhibitory input implemented
 * Initial wieghts of synapses implemented
