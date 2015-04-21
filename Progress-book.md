@@ -1,6 +1,10 @@
 # Balanced Networks
 ## Jiri Brummer
 
+### 21-4-2015
+* Worked on synapses and learning rule
+* Worked on scatter plot as Fig 2B of Yger 2013.
+
 ### 20-4-2015
 * Preparation for presentation Lab Meeting
 
