@@ -1,6 +1,14 @@
 # Balanced Networks
 ## Jiri Brummer
 
+### 22-4-2015
+* Decided to let go off the convallis learning rule
+* Now focussing on the network parameters of Yger 2013 and try to get it balanced. It is a neuron model which is more similar to reality. So a balanced network with this neuron is already an improvement.
+* If it gets balanced, examine if all four states could be reached, and which parameter space is needed.
+* Possibility: implement STDP and do unsupervised learning.
+
+* Right now, network parameters are implemented and it is working. But no balance yet. Scaling factor of Golomb (2000) for test phase (same as in balanced network similar to Brunel).
+
 ### 21-4-2015
 * Worked on synapses and learning rule
 * Worked on scatter plot as Fig 2B of Yger 2013.
