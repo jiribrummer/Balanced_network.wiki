@@ -5,6 +5,10 @@
 * All parameters of Yger 2013 are implemented en simulations with large network (4500 neurons) run.
 * Made independent spike trains for each neuron in stead of 1 input neuron to all neurons.
 * Rerun the large network simulation.
+* Because there is no input, the conductance of poisson trains is made 4 nS i.s.o. 1 nS. With this change, simulations of 4500 neuron network results in a balanced state. Not perfectly similar to Brunel but looks a bit like the AR state. 
+![](https://github.com/jiribrummer/Balanced_network/blob/master/img/Yger%202013%20network%20-%20balanced%20state%20with%204500%20neurons..png?raw=true)
+* What stands out is that there is quite a lot of burst firing
+* Now exploring whether other states could be reached.
 
 ### 22-4-2015
 * Decided to let go off the convallis learning rule
