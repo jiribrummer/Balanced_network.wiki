@@ -1,6 +1,11 @@
 # Balanced Networks
 ## Jiri Brummer
 
+## 23-4-2015
+* All parameters of Yger 2013 are implemented en simulations with large network (4500 neurons) run.
+* Made independent spike trains for each neuron in stead of 1 input neuron to all neurons.
+* Rerun the large network simulation.
+
 ### 22-4-2015
 * Decided to let go off the convallis learning rule
 * Now focussing on the network parameters of Yger 2013 and try to get it balanced. It is a neuron model which is more similar to reality. So a balanced network with this neuron is already an improvement.
