@@ -8,7 +8,29 @@
 * Because there is no input, the conductance of poisson trains is made 4 nS i.s.o. 1 nS. With this change, simulations of 4500 neuron network results in a balanced state. Not perfectly similar to Brunel but looks a bit like the AR state. 
 ![](https://github.com/jiribrummer/Balanced_network/blob/master/img/Yger%202013%20network%20-%20balanced%20state%20with%204500%20neurons..png?raw=true)
 * What stands out is that there is quite a lot of burst firing
-* Now exploring whether other states could be reached.
+
+* First check wheter scaling factor works properly. So same parameters and 800 : 200 neurons with the previously calculated epsilon. Check whether the same results will arise.
+
+* As shown below, after scaling the behaviour of the netwerk reamins quite the same.
+
+![](https://github.com/jiribrummer/Balanced_network/blob/master/img/Yger%202013%20network%20-%20balanced%20state%20with%204500%20neurons%20-%20after%20scaling.png?raw=true)
+
+* Now exploring whether other states could be reached. Trying to go from AR to SR, as the external imput parameter is the same in Brunel. So only a change in the relative strength of the inhibitory synaps should cause a state transition. Given that in the Brunel paper the ratio of g state SR:AR is 3:5 and that the AR state in the yger simulations contains a g of 8, the g in SR g should be 8/5 * 3 = 4.8. Results shown below:
+
+![](https://github.com/jiribrummer/Balanced_network/blob/master/img/Yger%202013%20network%20-%20balanced%20state%20with%201000%20neurons%20-%20ginh%20=%204.8.png?raw=true)
+
+* Exploring with an even lower ginh: 3. This is the ratio used in Brunel. Meanwhile trying to visualize the behaviour of both excitatory and inhibitory neurons. With ging = 3 the state reached looks quite similar to state SR of Brunel (see below). Parameters used (ginh = 3; gext = 4)
+
+![](https://github.com/jiribrummer/Balanced_network/blob/master/img/Yger%202013%20network%20-%20balanced%20state%20with%201000%20neurons%20-%20ginh%20=%203.png?raw=true)
+
+Now looking for the SI state. Tried several parameter sets, but not yet systematically.
+
+-- ginh = 6; gext = 8 -- Not really a state of Brunel 9see below)
+
+![](https://github.com/jiribrummer/Balanced_network/blob/master/img/Yger%202013%20network%20-%20balanced%20state%20with%201000%20neurons%20-%20ginh%20=%206%20gext%20=%208.png?raw=true)
+
+next:
+Possibly start from SR state is best, and from there try to find the point where it changes state.
 
 ### 22-4-2015
 * Decided to let go off the convallis learning rule
