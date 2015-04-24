@@ -1,6 +1,21 @@
 # Balanced Networks
 ## Jiri Brummer
 
+24-4-2015
+
+* First feedback meeting with Fleur
+* Focus on gext and ginh as parameter space and explore the different states it can reach
+* Fixed external input: now a w value from a guassian distribution in stead of fixed value gext.
+* gext must be >= 2 in order to maintain a balanced state. Even with ginh = 1 no balance (see img)
+
+![](https://github.com/jiribrummer/Balanced_network/blob/master/img/Yger%202013%20network%20-%20balanced%20state%20with%201000%20neurons%20-%20ginh%20=%201%20gext%20=%201.png?raw=true)
+
+* So other way must be tried in order to reach AI state.
+
+* Set up loop for exploring all parameter space gext = 1-10 and ginh = 1-10. So 100 combinations will be explored. Let it run this weekend. Not working yet, saving files gives an error.
+
+
+
 ## 23-4-2015
 * All parameters of Yger 2013 are implemented en simulations with large network (4500 neurons) run.
 * Made independent spike trains for each neuron in stead of 1 input neuron to all neurons.
