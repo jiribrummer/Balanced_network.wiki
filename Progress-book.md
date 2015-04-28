@@ -1,6 +1,10 @@
 # Balanced Networks
 ## Jiri Brummer
 
+25-4-2015
+* Fixed loop for long simulations. So will be run upcoming night.
+* 
+
 24-4-2015
 
 * First feedback meeting with Fleur
