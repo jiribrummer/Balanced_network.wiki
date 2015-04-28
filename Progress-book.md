@@ -3,7 +3,8 @@
 
 25-4-2015
 * Fixed loop for long simulations. So will be run upcoming night.
-* 
+* Uploaded framework for report
+* Finally got loop for large amount of simulations working. Now 100 trials can be run, png files will ne saved and vector file will still be accessible for more detailed view. So 100 png files can be scannen quite quickly and the interesting ones can be examined in more detail. 
 
 24-4-2015
 
