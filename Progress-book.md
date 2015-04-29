@@ -6,7 +6,7 @@
 https://github.com/jiribrummer/Balanced_network/wiki/Notes
 * Sketched an overview of interesting ranges.
 * Upcoming night rerun simulations with smaller range with smaller stepsize. Hopefully gain more insight in transitions between states.
-* 
+* Filled in framework for report: Introduction.
 
 28-4-2015
 * Fixed loop for long simulations. So will be run upcoming night.
