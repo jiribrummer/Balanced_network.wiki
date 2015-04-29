@@ -1,8 +1,10 @@
-### Points to discuss during feedback meeting 24-4
+## Points to discuss during feedback meeting 24-4
 * Submission first version report
 * Final presentation in lab meeting
 
-### Notes on results of simulation of 100 trails with various gext and ginh
+## Notes on results of simulation of 100 trails with various gext and ginh
+### All results can be found at https://github.com/jiribrummer/Balanced_network/tree/master/results/100%20trials%2C%20ginh%20gext%20space
+
 1. 
 
 ![](https://github.com/jiribrummer/Balanced_network/blob/master/results/100%20trials,%20ginh%20gext%20space/Edited/gext%202,%20ginh%202,%20500-600%20ms.%20Note%201.png?raw=true)
