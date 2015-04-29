@@ -1,7 +1,14 @@
 # Balanced Networks
 ## Jiri Brummer
 
-25-4-2015
+29-4-2015
+* Analyzed results from 100 trial simulation. Notes can be found on the Notes wiki:
+https://github.com/jiribrummer/Balanced_network/wiki/Notes
+* Sketched an overview of interesting ranges.
+* Upcoming night rerun simulations with smaller range with smaller stepsize. Hopefully gain more insight in transitions between states.
+* 
+
+28-4-2015
 * Fixed loop for long simulations. So will be run upcoming night.
 * Uploaded framework for report
 * Finally got loop for large amount of simulations working. Now 100 trials can be run, png files will ne saved and vector file will still be accessible for more detailed view. So 100 png files can be scannen quite quickly and the interesting ones can be examined in more detail. 
