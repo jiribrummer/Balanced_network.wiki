@@ -1,19 +1,23 @@
 # Balanced Networks
 ## Jiri Brummer
 
-29-4-2015
+###30-4-2015
+* Simulations not performed because of an error. Now fixed so next night simulations will be run.
+
+
+###29-4-2015
 * Analyzed results from 100 trial simulation. Notes can be found on the Notes wiki:
 https://github.com/jiribrummer/Balanced_network/wiki/Notes
 * Sketched an overview of interesting ranges.
 * Upcoming night rerun simulations with smaller range with smaller stepsize. Hopefully gain more insight in transitions between states.
 * Filled in framework for report: Introduction.
 
-28-4-2015
+###28-4-2015
 * Fixed loop for long simulations. So will be run upcoming night.
 * Uploaded framework for report
 * Finally got loop for large amount of simulations working. Now 100 trials can be run, png files will ne saved and vector file will still be accessible for more detailed view. So 100 png files can be scannen quite quickly and the interesting ones can be examined in more detail. 
 
-24-4-2015
+###24-4-2015
 
 * First feedback meeting with Fleur
 * Focus on gext and ginh as parameter space and explore the different states it can reach
@@ -28,7 +32,7 @@ https://github.com/jiribrummer/Balanced_network/wiki/Notes
 
 
 
-## 23-4-2015
+### 23-4-2015
 * All parameters of Yger 2013 are implemented en simulations with large network (4500 neurons) run.
 * Made independent spike trains for each neuron in stead of 1 input neuron to all neurons.
 * Rerun the large network simulation.
