@@ -5,6 +5,7 @@
 * Simulations not performed because of an error. Now fixed so next night simulations will be run.
 * New range for simulations: gext: arange(1.5,6.5,.5); ginh: arange(2,6.5,.5). Hopefully gain more information about transition of different states, as the stepsize is decreased.
 * Worked on framework for report. First version uploaded to github. Material to discuss on 1-5-2015 during meeting with Fleur.
+* Prepared some questions to talk about on 1-5
 
 
 ###29-4-2015
