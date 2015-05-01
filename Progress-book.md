@@ -3,7 +3,7 @@
 
 ### 1-5-2015
 * Meeting with Fleur (see Notes wiki)
-* Working on function to calculate CV.
+* Working on function to calculate CV and plot ISI's.
 
 ###30-4-2015
 * Simulations not performed because of an error. Now fixed so next night simulations will be run.
