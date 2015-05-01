@@ -1,3 +1,11 @@
+## Points discussed with Fleur on 1-5
+* Framework for report. Add in introduction different view op Shadlen & Newsome and Softky & Koch. 
+* Calculate CV for quantification of regularity. For synchrony: make histograms of frequency and f.e. mean of 10 highest peaks as measure for synchrony.
+* Possibility; make histograms of frequency and see whether these peaks differ
+* Create color plots per variable to see if there are different states visible.
+* Statistics to differentiate between different states: Least squares/ k-means
+* With large simulations: store all data so in can be exported to matlab to try different statistics.
+
 ## Points to discuss during feedback meeting 24-4
 * Submission first version report
 * Final presentation in lab meeting
