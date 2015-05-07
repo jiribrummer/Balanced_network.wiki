@@ -3,6 +3,7 @@
 
 ### 7-5-2015
 * Working color plots of CV. Now implementing in loop for large simulations
+* Color plot of CV working. Preparing code for long simulation upcoming night. Parameters using: ginh 1-10; gext 1-10.
 
 ### 6-5-2015
 * Calculation of ISI, CV and historgram plotting working
