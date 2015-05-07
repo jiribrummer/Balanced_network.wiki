@@ -6,6 +6,7 @@
 * Color plot of CV working. Preparing code for long simulation upcoming night. Parameters using: ginh 1-10; gext 1-10.
 * Code ready for large simulations. Both histograms of CV's and overall netork activity plots are saved. Finally a color plot of CV's of all parameter sets is produced.
 * Worked on introduction of report.
+* Added mask to prevent a colormap error when there are no spikes, ergo no CV value
 
 ### 6-5-2015
 * Calculation of ISI, CV and historgram plotting working
