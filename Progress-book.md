@@ -1,6 +1,9 @@
 # Balanced Networks
 ## Jiri Brummer
 
+### 7-5-2015
+* Working color plots of CV. Now implementing in loop for large simulations
+
 ### 6-5-2015
 * Calculation of ISI, CV and historgram plotting working
 * Now working on the color plots of the CV's of ranges of ginh and gext
