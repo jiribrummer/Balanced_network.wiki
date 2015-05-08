@@ -1,3 +1,51 @@
+## Notes on simulation of night 7-5 to 8-5. Calculated average coefficient of variance for the parameters ginh 1-10; gext 1-10. Produced color plot of all results, and per parameter set a histogram of the distribution of CV's per neuron.
+
+### Color plot of all parameters 
+
+![](https://github.com/jiribrummer/Balanced_network/blob/master/results/colorplot,%20hist%20and%20fig%20of%20CV%20ginh%201-10,%20gext%201-10/colorplot.png?raw=true)
+
+* The row of gext=1 is not interesting for this plot. The differences of the colors are based on a very little number of spikes. So not reliable at all!
+
+* The second row, gext = 2, shows that with low inhibition (ginh = 1 & 2) causes high regularity. The global activity shows a SR state, so this is not a surprise. The gext = 3 cell shows a intermediate between the high and low regular cells. In the global activity this is shown as the phase transition between the SR and (as mentioned before) the bursting synchrony state. See below for the three different phases.
+
+![](https://github.com/jiribrummer/Balanced_network/blob/master/results/colorplot,%20hist%20and%20fig%20of%20CV%20ginh%201-10,%20gext%201-10/fig2020.png?raw=true)
+
+![](https://github.com/jiribrummer/Balanced_network/blob/master/results/colorplot,%20hist%20and%20fig%20of%20CV%20ginh%201-10,%20gext%201-10/hist2020.png?raw=true)
+
+SR state. Almost all neurons fire after refractory period is passed, so almost all CV's are almost 0.
+
+![](https://github.com/jiribrummer/Balanced_network/blob/master/results/colorplot,%20hist%20and%20fig%20of%20CV%20ginh%201-10,%20gext%201-10/fig2030.png?raw=true)
+
+Transition from SR to bursting state. Some neurons still in SR but some are already bursting. This results in the following distribution of CV's:
+
+![](https://github.com/jiribrummer/Balanced_network/blob/master/results/colorplot,%20hist%20and%20fig%20of%20CV%20ginh%201-10,%20gext%201-10/hist2030.png?raw=true)
+
+Most neurons still van a CV value close to 1, but a significantly amount of other show more irregular behaviour as is visible in the higer mean CV value (around .5)
+
+![](https://github.com/jiribrummer/Balanced_network/blob/master/results/colorplot,%20hist%20and%20fig%20of%20CV%20ginh%201-10,%20gext%201-10/fig2040.png?raw=true)
+
+![](https://github.com/jiribrummer/Balanced_network/blob/master/results/colorplot,%20hist%20and%20fig%20of%20CV%20ginh%201-10,%20gext%201-10/hist2040.png?raw=true)
+
+The synchronized regular state shows an high CV value, which would say it fires highly irregular. However, when looking at the global network activity, it looks like there is some regularity visible. Actually there are two regularities: the spikes within a burst and the bursts. Because of the 2 regularities, the overall regularity is averaged out. So an analysis of the ISI of this parameter set gives more insight (https://github.com/jiribrummer/Balanced_network/tree/master/results/colorplot%2C%20hist%20and%20fig%20of%20CV%20ginh%201-10%2C%20gext%201-10/ISI%20simulation%20gext%202)
+
+The global activity plot and CV histogram look quite similar. But the distribution of ISI (all ISI of all neurons are added to a list and then plotted) shows 2 peaks: 1 for the regularity within a burst and 1 for between bursts. 
+
+![](https://github.com/jiribrummer/Balanced_network/blob/master/results/colorplot,%20hist%20and%20fig%20of%20CV%20ginh%201-10,%20gext%201-10/ISI%20simulation%20gext%202/hist_ISI_2040.png?raw=true)
+![](https://github.com/jiribrummer/Balanced_network/blob/master/results/colorplot,%20hist%20and%20fig%20of%20CV%20ginh%201-10,%20gext%201-10/ISI%20simulation%20gext%202/hist2_ISI_2040.png?raw=true)
+
+Based on these observations it is questionable if the CV value is a valid measure for regularity. But for now I will continue with the analyses of the CV matrix, but this is defenately **a major point for the discussion.**
+
+ginh increasing to 9, the global activity shows a decrease of synchronized bursting. So, from ginh = 4 untill ginh = 9, the CV value decreases, as the 'second ISI peak', the peak of the bursting behaviour, disappears. The ISI histogram becomes more and more right skewed:
+
+![](https://github.com/jiribrummer/Balanced_network/blob/master/results/colorplot,%20hist%20and%20fig%20of%20CV%20ginh%201-10,%20gext%201-10/ISI%20simulation%20gext%202/hist_ISI_2090.png?raw=true)
+
+Looking at the CV histograms; after the gext = 2 ginh = 4 (a highly synchronized bursting behaviour), when the ginh increases, this behaviour declines and the CV histograms become more evenly distributed, and the peak around 0 increases. This could have 2 causes: more neurons become highly regular, or the absolute number of spikes is so low (high inhibition) that when a neuron fires only 2 spikes, the CV will be zero.
+
+![](https://github.com/jiribrummer/Balanced_network/blob/master/results/colorplot,%20hist%20and%20fig%20of%20CV%20ginh%201-10,%20gext%201-10/ISI%20simulation%20gext%202/hist2050.png?raw=true)
+![](https://github.com/jiribrummer/Balanced_network/blob/master/results/colorplot,%20hist%20and%20fig%20of%20CV%20ginh%201-10,%20gext%201-10/ISI%20simulation%20gext%202/hist2090.png?raw=true)
+
+So the conclusion of the row of gext = 2: With little inhibition the neurons are highly regular, as the refractory period is the only limit on a spike. When inhibition increases, there is a flipping point where the SR state becomes a synchronous bursting state. This flipping point is medium regular: it is a mix of neurons which fire regular and neurons which fire irregular. When the network reaches the synchronous bursting state, the CV values are very high. This is probably because of the 2 peaks in the ISI distribution. Even though the neurons fire regular within a burst, the overall regularity measure says the neurons fire irregularly. When inhibition increases more, the bursting behaviour declines and the network comes in a 'normal' irregular state, with still relatively high CV values, but based on a right skewed distribution of the ISI in stead of a distribution with 2 peaks. 
+
 ## Points discussed with Fleur on 1-5
 * Framework for report. Add in introduction different view op Shadlen & Newsome and Softky & Koch. 
 * Calculate CV for quantification of regularity. For synchrony: make histograms of frequency and f.e. mean of 10 highest peaks as measure for synchrony.
