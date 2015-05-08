@@ -1,6 +1,11 @@
 # Balanced Networks
 ## Jiri Brummer
 
+### 8-5-2015
+* Exported data from simulation to matlab and able te reproduce same color plot.
+* Added code to script file so the data will automatically exported to matlab files, in order to be able to edit figures after simulations
+* Analysing histograms of simulation of average CV's with ginh 1-10; gext 1-10
+
 ### 7-5-2015
 * Working color plots of CV. Now implementing in loop for large simulations
 * Color plot of CV working. Preparing code for long simulation upcoming night. Parameters using: ginh 1-10; gext 1-10.
