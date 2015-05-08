@@ -46,6 +46,8 @@ Looking at the CV histograms; after the gext = 2 ginh = 4 (a highly synchronized
 
 So the conclusion of the row of gext = 2: With little inhibition the neurons are highly regular, as the refractory period is the only limit on a spike. When inhibition increases, there is a flipping point where the SR state becomes a synchronous bursting state. This flipping point is medium regular: it is a mix of neurons which fire regular and neurons which fire irregular. When the network reaches the synchronous bursting state, the CV values are very high. This is probably because of the 2 peaks in the ISI distribution. Even though the neurons fire regular within a burst, the overall regularity measure says the neurons fire irregularly. When inhibition increases more, the bursting behaviour declines and the network comes in a 'normal' irregular state, with still relatively high CV values, but based on a right skewed distribution of the ISI in stead of a distribution with 2 peaks. 
 
+NB. As this is the lowest gext value which show balanced network activity, an extra simulation with ginh 10-14 is performed in order to see whether more inhibition changes the behaviour. The produced plots support the conclusion drawn above. Plots can be found in results folder.
+
 ## Points discussed with Fleur on 1-5
 * Framework for report. Add in introduction different view op Shadlen & Newsome and Softky & Koch. 
 * Calculate CV for quantification of regularity. For synchrony: make histograms of frequency and f.e. mean of 10 highest peaks as measure for synchrony.
