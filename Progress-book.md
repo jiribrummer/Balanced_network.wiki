@@ -5,6 +5,8 @@
 * Exported data from simulation to matlab and able te reproduce same color plot.
 * Added code to script file so the data will automatically exported to matlab files, in order to be able to edit figures after simulations
 * Analysing histograms of simulation of average CV's with ginh 1-10; gext 1-10
+* Added histograms of ISI to code
+* Prepare simulations for large range of parameters, with large stepsize. ginh and gext 1-50, with steps of 10, and see if the range now focussing on is the right one.
 
 ### 7-5-2015
 * Working color plots of CV. Now implementing in loop for large simulations
