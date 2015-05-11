@@ -1,6 +1,10 @@
 # Balanced Networks
 ## Jiri Brummer
 
+### 11-5-2015
+* Finished introduction of report
+* Working on Methods
+
 ### 8-5-2015
 * Exported data from simulation to matlab and able te reproduce same color plot.
 * Added code to script file so the data will automatically exported to matlab files, in order to be able to edit figures after simulations
