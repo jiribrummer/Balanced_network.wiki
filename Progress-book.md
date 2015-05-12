@@ -3,6 +3,7 @@
 
 ### 12-5-2015
 * Finished materials & methods of report
+* Created example plot voor all 4 dimensions
 
 ### 11-5-2015
 * Finished introduction of report
