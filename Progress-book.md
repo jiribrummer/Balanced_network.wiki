@@ -1,6 +1,9 @@
 # Balanced Networks
 ## Jiri Brummer
 
+### 12-5-2015
+* Finished materials & methods of report
+
 ### 11-5-2015
 * Finished introduction of report
 * Working on Methods
