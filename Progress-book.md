@@ -1,6 +1,9 @@
 # Balanced Networks
 ## Jiri Brummer
 
+### 13-5-2015
+* Finished results section of report. (at least, the results which I already have found)
+
 ### 12-5-2015
 * Finished materials & methods of report
 * Created example plot voor all 4 dimensions
