@@ -1,6 +1,9 @@
 # Balanced Networks
 ## Jiri Brummer
 
+### 18-5-2015
+* Fixed code for smaller stepsize (0.5 in stead of 1). Now ready for simulation of 10x10 with stepsize 0.5. This wil result in a more detailed colorplot (+- 400 pixels in stead of 100).
+
 ### 13-5-2015
 * Finished results section of report. (at least, the results which I already have found)
 
