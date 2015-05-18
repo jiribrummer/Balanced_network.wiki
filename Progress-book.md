@@ -3,6 +3,9 @@
 
 ### 18-5-2015
 * Fixed code for smaller stepsize (0.5 in stead of 1). Now ready for simulation of 10x10 with stepsize 0.5. This wil result in a more detailed colorplot (+- 400 pixels in stead of 100).
+* Meeting with Fleur about quantification of synchrony and statistics:
+- Synchrony measure will be the average of the highest 10 peaks, corrected for the total frequency. So it is the relative frequency in stead of absolute, so it is better comparable between states
+- Statistics: k-means will be used to differentiate between different states. Aveage values of CV and the measure for synchrony will be used.
 
 ### 13-5-2015
 * Finished results section of report. (at least, the results which I already have found)
