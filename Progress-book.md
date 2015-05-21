@@ -1,6 +1,13 @@
 # Balanced Networks
 ## Jiri Brummer
 
+### 21-5-2015
+* Analysed first test of synchrony measure simulation. Worked properly, so large simulation can be run.
+* Expanded script of kmeans analysis. Now a color plot is made with colors for different groups, created by the kmeans analysis. See example:
+![](https://github.com/jiribrummer/Balanced_network/blob/master/results/k-means%20analyses/example%20of%20kmeans%20analysis.png?raw=true)
+* Wrote script for return plot, and kmeans analysis which differentiates between different groups and colors them in the return plot. See example:
+![](https://github.com/jiribrummer/Balanced_network/blob/master/results/Return%20plot/example%20of%20return%20plot,%20colored%20by%20kmeans%20analysis.png?raw=true)
+
 ### 20-5-2015
 * Made histograms of scaled frequency. Besides the peak at 0, there was no second peak visible, which was expected. So as measure for synchrony, the mean of all scaled frequencies is used, without the zero's.
 * Code ready for simulations of gext 1-10 & ginh 1-10.
