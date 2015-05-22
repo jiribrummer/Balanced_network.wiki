@@ -1,3 +1,23 @@
+## Notes on simultion of night 21-5 to 22-5. Calculated frequency measure for parameters ginh 1-10; gext 1-10. Produced color plot of all results, and per parameter set a histogram of the distribution of the relative frequencies. 
+
+### Color plot for all parameters
+
+![](https://github.com/jiribrummer/Balanced_network/blob/master/results/Frequency%20analysis%20gext%201-10,%20ginh%201-10/Matlab%20edit/Colorplot%20ginh%201-10%20gext%201-10.png?raw=true)
+
+gext = 1 row is not a balanced state, so the measure is not meaningful and therefore disturbs the color plot. Leaving out the first row, gives the following color plot:
+
+![](https://github.com/jiribrummer/Balanced_network/blob/master/results/Frequency%20analysis%20gext%201-10,%20ginh%201-10/Matlab%20edit/Colorplot%20ginh%201-10%20gext%202-10.png?raw=true)
+
+Tere is a difference in synchrony shown. If this is combined with the regularity data, a 4D surface plot can be made:
+
+![](https://github.com/jiribrummer/Balanced_network/blob/master/results/Frequency%20analysis%20gext%201-10,%20ginh%201-10/Matlab%20edit/Surface%20plot%20with%20both%20regularity%20and%20synchrony.png?raw=true)
+
+Judged by eye, you could say there is a SR state (ginh 1-3 and gext 2-10), a SI state (ginh 4-9 and gext 2-3) and a AI state (ginh 4-9 and gext 3-9). Ginh 3-4 and gext 4-9 is a kind of quite regular asynchronous state). To verify this, kmeans analysis can be performed in order to check whether these boundries are found as well. 
+
+The kmeans analysis exposes 4 different states, but not exactly as mentioned above:
+
+![](https://github.com/jiribrummer/Balanced_network/blob/master/results/Frequency%20analysis%20gext%201-10,%20ginh%201-10/Matlab%20edit/kmeans_of_cv_and_synchr.png?raw=true)
+
 ## Notes on simulation of night 7-5 to 8-5. Calculated average coefficient of variance for the parameters ginh 1-10; gext 1-10. Produced color plot of all results, and per parameter set a histogram of the distribution of CV's per neuron.
 
 ### Color plot of all parameters 
