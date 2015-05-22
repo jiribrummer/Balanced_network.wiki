@@ -1,6 +1,11 @@
 # Balanced Networks
 ## Jiri Brummer
 
+### 22-5-2015
+* Analysed data of synchrony measure simulations. Data output can be analysed properly in matlab. 
+* For analysis see notes
+* Prepared simulation for long weekend. In 1 simulation with parameters gext 1.5-10.5, ginh 1-10, stepsize .5, a 20x20 grid could be produced for both synchrony and regularity. Moreover matlab data is stored so similar analyses can be performed as on the small simulations.
+
 ### 21-5-2015
 * Analysed first test of synchrony measure simulation. Worked properly, so large simulation can be run.
 * Expanded script of kmeans analysis. Now a color plot is made with colors for different groups, created by the kmeans analysis. See example:
