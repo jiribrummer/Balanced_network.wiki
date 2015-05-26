@@ -1,6 +1,18 @@
 # Balanced Networks
 ## Jiri Brummer
 
+### 26-5-2015
+* Analysed data from simulation with parameters gext 1.5-10.5, ginh 1-10, stepsize .5. Error occurred because of a memory problem. This was because every iteration the plot data was kept in working memory. Now the simulation should be able to finish.
+* Edited code so only calculations are performed on the spikes between 500 and 600 ms instead of 0-600 ms. 
+* Upcoming night simulations are performed with gext = 2-10; ginh = 1-10. Reason: check whether the time scale makes a difference in the quantification. 
+* Made matlab script in order to determine the number of clusters. Analysed last simulation and this plot came out:
+
+![](https://github.com/jiribrummer/Balanced_network/blob/master/results/Frequency%20analysis%20gext%201-10,%20ginh%201-10/Matlab%20edit/determination_of_clusters.png?raw=true)
+
+If you zoom in, you can see that 4 clusters is acceptable:
+
+![](https://github.com/jiribrummer/Balanced_network/blob/master/results/Frequency%20analysis%20gext%201-10,%20ginh%201-10/Matlab%20edit/determination_of_clusters_zoomed.png?raw=true)
+
 ### 22-5-2015
 * Analysed data of synchrony measure simulations. Data output can be analysed properly in matlab. 
 * For analysis see notes
