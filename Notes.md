@@ -1,3 +1,13 @@
+## [EDIT. Bug discovered in kmeans. So those analyses were performed again] Notes on simultion of night 21-5 to 22-5. Calculated frequency measure for parameters ginh 1-10; gext 1-10. Produced color plot of all results, and per parameter set a histogram of the distribution of the relative frequencies.
+
+Used elbow method to determine number of clusters:
+
+![](https://github.com/jiribrummer/Balanced_network/blob/master/results/Frequency%20analysis%20gext%201-10,%20ginh%201-10/Matlab%20edit/determination_of_clusters_after_scaling_zoomed.png?raw=true)
+
+kmeans analyses with 4 clusters resulted in the following clusters:
+
+![](https://github.com/jiribrummer/Balanced_network/blob/master/results/Frequency%20analysis%20gext%201-10,%20ginh%201-10/Matlab%20edit/clustering_after_scaling.png?raw=true)
+
 ## Notes on simultion of night 21-5 to 22-5. Calculated frequency measure for parameters ginh 1-10; gext 1-10. Produced color plot of all results, and per parameter set a histogram of the distribution of the relative frequencies. 
 
 ### Color plot for all parameters
