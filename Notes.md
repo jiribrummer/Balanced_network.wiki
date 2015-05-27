@@ -1,3 +1,37 @@
+## Notes on simultion of night 26-5 to 27-5. Calculated frequency measure for parameters ginh 1-10; gext 2-11, timescale 500-600ms. Produced color plot of all results, and per parameter set a histogram of the distribution of the relative frequencies. 
+
+Examined is whether it makes difference to give the network some time to get alanced, and only take data of the last 100ms for measures of regularity and synchrony.
+
+### Regularity
+
+![](https://github.com/jiribrummer/Balanced_network/blob/master/results/Synchrony%20and%20regularity%20gext%202-11;%20ginh%201-10;%20stepsize%201;%20timescale%20500-600%20ms/Matlab%20edit/Regularity.png?raw=true)
+
+The regularity plot is quite similar.
+
+### Synchrony
+
+![](https://github.com/jiribrummer/Balanced_network/blob/master/results/Synchrony%20and%20regularity%20gext%202-11;%20ginh%201-10;%20stepsize%201;%20timescale%20500-600%20ms/Matlab%20edit/Synchrony.png?raw=true)
+
+The synchrony colorplot does not show much difference as well.
+
+### Both Regularity and synchrony
+
+![](https://github.com/jiribrummer/Balanced_network/blob/master/results/Synchrony%20and%20regularity%20gext%202-11;%20ginh%201-10;%20stepsize%201;%20timescale%20500-600%20ms/Matlab%20edit/Regularity%20and%20synchrony.png?raw=true)
+
+Same goes for the 4D plot.
+
+### Kmeans analyses
+
+Now we can objectively see whether there appear different ranges of states:
+
+![](https://github.com/jiribrummer/Balanced_network/blob/master/results/Synchrony%20and%20regularity%20gext%202-11;%20ginh%201-10;%20stepsize%201;%20timescale%20500-600%20ms/Matlab%20edit/Determination%20of%20number%20of%20clusters.png?raw=true)
+
+So kmeans analyses with four clusters:
+
+![](https://github.com/jiribrummer/Balanced_network/blob/master/results/Synchrony%20and%20regularity%20gext%202-11;%20ginh%201-10;%20stepsize%201;%20timescale%20500-600%20ms/Matlab%20edit/clusters.png?raw=true)
+
+The  color plot shows some differences with the analysis of time scale 0-600 ms
+
 ## [EDIT. Bug discovered in kmeans. So those analyses were performed again] Notes on simultion of night 21-5 to 22-5. Calculated frequency measure for parameters ginh 1-10; gext 1-10. Produced color plot of all results, and per parameter set a histogram of the distribution of the relative frequencies.
 
 Used elbow method to determine number of clusters:
