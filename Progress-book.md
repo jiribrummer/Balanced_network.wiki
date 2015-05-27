@@ -1,6 +1,11 @@
 # Balanced Networks
 ## Jiri Brummer
 
+### 27-5-2015
+* Analysed simulation with gext = 2-11; ginh = 1-10; stepsize 1 and timescale 500-600ms for calculations.
+* Discovered an error in the k means analysis: there was no scaling performed, so clutering was driven almost only by the CV value. The influence of the synchrony measure was very little as the abosulte values are much smaller. Now used scaling, divide value by the sum of all values, and different clusters appear. 
+
+
 ### 26-5-2015
 * Analysed data from simulation with parameters gext 1.5-10.5, ginh 1-10, stepsize .5. Error occurred because of a memory problem. This was because every iteration the plot data was kept in working memory. Now the simulation should be able to finish.
 * Edited code so only calculations are performed on the spikes between 500 and 600 ms instead of 0-600 ms. 
