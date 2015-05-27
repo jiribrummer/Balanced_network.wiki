@@ -5,6 +5,7 @@
 * Analysed simulation with gext = 2-11; ginh = 1-10; stepsize 1 and timescale 500-600ms for calculations.
 * Discovered an error in the k means analysis: there was no scaling performed, so clutering was driven almost only by the CV value. The influence of the synchrony measure was very little as the abosulte values are much smaller. Now used scaling, divide value by the sum of all values, and different clusters appear. 
 * Added analyses results to the Notes wiki. 
+* Prepared code for same simulation as yesterday, but with a intialization time of 500 ms en a record time of 700 ms in stead of initialization 500ms record 100ms, in order to hopefully get better distinction between states as there will be more data.
 
 
 ### 26-5-2015
