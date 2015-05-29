@@ -1,6 +1,9 @@
 # Balanced Networks
 ## Jiri Brummer
 
+### 28 & 29-5-2015
+* Worked on first version of report.
+
 ### 27-5-2015
 * Analysed simulation with gext = 2-11; ginh = 1-10; stepsize 1 and timescale 500-600ms for calculations.
 * Discovered an error in the k means analysis: there was no scaling performed, so clutering was driven almost only by the CV value. The influence of the synchrony measure was very little as the abosulte values are much smaller. Now used scaling, divide value by the sum of all values, and different clusters appear. 
