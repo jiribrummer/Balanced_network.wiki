@@ -1,6 +1,9 @@
 # Balanced Networks
 ## Jiri Brummer
 
+### 1-6-2015
+* Worked on new measure for synchrony
+
 ### 28 & 29-5-2015
 * Worked on first version of report.
 
