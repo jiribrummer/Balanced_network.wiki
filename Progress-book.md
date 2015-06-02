@@ -1,6 +1,11 @@
 # Balanced Networks
 ## Jiri Brummer
 
+### 2-6-2015
+* Discussed feedack from Fleur on first version of report
+* Defined new measure for synchrony: compare the average of 3 highest peaks of global activity with the average of the three highest peaks of a poisson spike train with the same number of spikes, randomly distributed. 
+* Implemented the new measure in the simulation script and prepared code for simulations during the night with new measure for synchrony.
+
 ### 1-6-2015
 * Worked on new measure for synchrony
 
