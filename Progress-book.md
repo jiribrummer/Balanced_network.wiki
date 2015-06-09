@@ -1,6 +1,20 @@
 # Balanced Networks
 ## Jiri Brummer
 
+### 9-6-2015
+* Working on report
+
+### 8-6-2015
+* Large simulation not finished due Windows update, unfortunately data not useful
+* Working on report
+
+### 4-6-2015
+* Working on report and prepared code for large simulation, 20x20.
+
+### 3-6-2015
+* Analysing data of new synchrony measure
+* Working on report
+
 ### 2-6-2015
 * Discussed feedack from Fleur on first version of report
 * Defined new measure for synchrony: compare the average of 3 highest peaks of global activity with the average of the three highest peaks of a poisson spike train with the same number of spikes, randomly distributed. 
