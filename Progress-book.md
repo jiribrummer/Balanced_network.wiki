@@ -1,6 +1,10 @@
 # Balanced Networks
 ## Jiri Brummer
 
+### 10-6-2015
+* Working on report
+* Created new images of latest simulations for report
+
 ### 9-6-2015
 * Working on report
 
